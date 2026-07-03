@@ -1,0 +1,2 @@
+mountpoints:
+  /: https://poc.kesef.cloud/ssrf/aem-eds/fstab-mountpoint/canary1
